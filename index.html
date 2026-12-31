@@ -1,32 +1,209 @@
+HTML
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Hashan Live</title>
-  <meta name="description" content="🎮 Welcome to HASHAN LIVE!" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome to HASHAN LIVE!</title>
 
-  <!-- Custom Thumbnail & Preview (Facebook, WhatsApp, LinkedIn, Discord) -->
+  <!-- Primary Meta Tags -->
+  <meta name="title" content="Welcome to HASHAN LIVE!" />
+  <meta name="description" content="Join me to complete the journey! Open-world gaming, live streams, and epic adventures on Hashan Live." />
+
+  <!-- Open Graph / Facebook / WhatsApp / Discord -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Hashan Live" />
-  <meta property="og:description" content="🎮 Welcome to HASHAN LIVE!" />
-  <meta property="og:image" content="https://github.com/Hashan995/YT/thumbnail.jpeg" />
+  <meta property="og:url" content="https://hashan995.github.io/YT/" />
+  <meta property="og:title" content="Welcome to HASHAN LIVE!" />
+  <meta property="og:description" content="Join me to complete the journey! Subscribe for gaming streams and open-world adventures." />
+  <meta property="og:image" content="https://hashan995.github.io/YT/thumbnail.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
 
-  <!-- Twitter / X Large Thumbnail -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Hashan Live" />
-  <meta name="twitter:description" content="🎮 Welcome to HASHAN LIVE!" />
-  <meta name="twitter:image" content="https://github.com/Hashan995/YT/thumbnail.jpeg" />
+  <!-- Twitter / X Card -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://hashan995.github.io/YT/" />
+  <meta property="twitter:title" content="Welcome to HASHAN LIVE!" />
+  <meta property="twitter:description" content="Join me to complete the journey! Subscribe for gaming streams and open-world adventures." />
+  <meta property="twitter:image" content="https://hashan995.github.io/YT/thumbnail.jpg" />
 
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
 
-  <!-- Automatic Redirect to Your YouTube Channel -->
-  <meta http-equiv="refresh" content="0; url=https://youtube.com/@HashanLiveStreaming" />
-  <script>
-    window.location.href = "https://youtube.com/@HashanLiveStreaming";
-  </script>
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at top right, #2e1065, #0f172a 55%, #020617);
+      color: #f8fafc;
+      padding: 20px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 680px;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+      backdrop-filter: blur(12px);
+    }
+
+    /* Banner / Thumbnail Area (1.91:1 aspect ratio) */
+    .banner-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1200 / 630;
+      background: #0f172a;
+      overflow: hidden;
+    }
+
+    .banner-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .badge {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      background: #ef4444;
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 6px 12px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: 0 4px 12px rgba(239, 68, 68, 0.4);
+    }
+
+    .badge::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      background: #fff;
+      border-radius: 50%;
+    }
+
+    /* Content Section */
+    .content {
+      padding: 28px;
+      text-align: center;
+    }
+
+    .channel-title {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      background: linear-gradient(90deg, #ffffff, #38bdf8, #a855f7);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 8px;
+    }
+
+    .tagline {
+      color: #94a3b8;
+      font-size: 1rem;
+      margin-bottom: 24px;
+      line-height: 1.5;
+    }
+
+    /* Buttons */
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 28px;
+      border-radius: 10px;
+      font-size: 1rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      opacity: 0.95;
+    }
+
+    .btn-youtube {
+      background: #ff0000;
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(255, 0, 0, 0.3);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.08);
+      color: #f8fafc;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .footer-note {
+      margin-top: 20px;
+      font-size: 0.8rem;
+      color: #64748b;
+    }
+  </style>
 </head>
 <body>
-  <p>Redirecting to YouTube... <a href="https://youtube.com/@HashanLiveStreaming">Click here if not redirected</a>.</p>
+
+  <main class="card">
+    <!-- Custom Thumbnail Image -->
+    <div class="banner-wrapper">
+      <span class="badge">OFFICIAL CHANNEL</span>
+      <a href="https://www.youtube.com/@hashanlivestreaming" target="_blank" rel="noopener noreferrer">
+        <img src="thumbnail.jpg" alt="Hashan Live YouTube Channel Thumbnail" />
+      </a>
+    </div>
+
+    <!-- Card Details -->
+    <div class="content">
+      <h1 class="channel-title">HASHAN LIVE</h1>
+      <p class="tagline">
+        Join me to complete the journey! Open-world gaming, live streams, and epic adventures.
+      </p>
+
+      <div class="actions">
+        <a
+          class="btn btn-youtube"
+          href="https://www.youtube.com/@hashanlivestreaming"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          &#9654; Visit YouTube Channel
+        </a>
+        <a
+          class="btn btn-secondary"
+          href="https://www.youtube.com/@hashanlivestreaming?sub_confirmation=1"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Subscribe
+        </a>
+      </div>
+
+      <p class="footer-note">hashan995.github.io/YT</p>
+    </div>
+  </main>
+
 </body>
 </html>
